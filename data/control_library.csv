@@ -1,5 +1,6 @@
 Control ID,Control Label,Description,Associated Risk Scenarios,Risk Types Addressed,Policy Requirements Relationship,
-CONTROL-001,Establish AI system access controls,"Implement comprehensive access management including role-based access control (RBAC), authentication mechanisms, and audit logging for AI models and associated resources.
+CONTROL-001,Es
+tablish AI system access controls,"Implement comprehensive access management including role-based access control (RBAC), authentication mechanisms, and audit logging for AI models and associated resources.
 ","Compromised personally identifiable information, Compromised sensitive information",- Privacy,,
 CONTROL-009,Establish AI system documentation framework,"Implement comprehensive documentation requirements and processes covering training data provenance, system architecture, model cards, and component interactions to ensure transparent documentation of both the data lifecycle and system design.","Lack of training data transparency, Over- or under-reliance and unsafe use, Inadequate AI literacy and communication","- Explainability & Transparency
 - Human-AI Interaction",,
