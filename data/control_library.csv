@@ -58,4 +58,54 @@ CONTROL-040,Establish documentation sharing mechanism,"Implement a process to sh
 - CO-AIA.C9
 - CO-AIA.C10",
 CONTROL-041,Implement a risk reporting mechanism,"Establish processes to identify and disclose known or reasonably foreseeable risks, the discovery of new risks, or instances of non-conformity to third parties. ",Governance failures,- Societal Impact,- CO-AIA.C11,
-CONTROL-042,Establish a general purpose incident response mechanism,"Establish processes to enable incident monitoring and reporting. This includes defining ""serious incidents” or set a threshold for formal reporting based on regulatory requirements to third-parties, regulators, and impacted individuals.",Governance failures,- Societal Impact,- CO-AIA.C7,
+CONTROL-042,Establish a general purpose incident response mechanism,"Establish processes to enable incident monitoring and reporting. This includes defining ""serious incidents" or set a threshold for formal reporting based on regulatory requirements to third-parties, regulators, and impacted individuals.",Governance failures,- Societal Impact,- CO-AIA.C7,
+CONTROL-043,Establish operational model and delivery framework,"Identify and implement a suitable operational model to design, develop, and deliver AI systems securely and efficiently, considering technology impacts and hosting strategies.",Governance failures,- Societal Impact,"- ATS.1
+- ATS.2",
+CONTROL-044,Establish AI roles and capability management,"Identify and assign AI roles ensuring diverse teams with specialized skills, build and maintain AI capabilities through regular training, and mitigate staff over-reliance, under-reliance, and aversion to AI.",Inadequate AI literacy and communication,- Human-AI Interaction,"- ATS.3
+- ATS.29",
+CONTROL-045,Implement AI lifecycle audit and monitoring framework,"Provide end-to-end auditability with ongoing data-specific and model-specific checks across the AI lifecycle, including version management practices and audit logging.",Inadequate observability,- Explainability & Transparency,"- ATS.4
+- ATS.7",
+CONTROL-046,Establish AI system explainability requirements,"Explain the AI system and technology used including limitations and capabilities, explain outputs to end users, and explain how data is used and shared by the AI system.",Black box decision-making,- Explainability & Transparency,"- ATS.5
+- ATS.8",
+CONTROL-047,Implement bias management across AI lifecycle,"Identify how bias could affect people, processes, data and technologies, assess bias impact on use cases, and manage identified bias across the AI system lifecycle.",Stereotype perpetuation,- Fairness & Bias,"- ATS.6
+- ATS.19
+- ATS.23",
+CONTROL-048,Establish watermarking and AI disclosure framework,"Apply visual watermarks and metadata to generated content, ensure WCAG compatibility, provide clear indication of AI interaction, and assess watermarking risks and limitations.",AI deception,- Human-AI Interaction,- ATS.8,
+CONTROL-049,Implement AI system planning and assessment,"Define problems to be solved with context and stakeholders, assess AI and non-AI alternatives, analyze environmental impact and sustainability, perform cost analysis, and analyze AI impact on solution delivery.",Environmental harm,- Environmental Harm,"- ATS.9
+- ATS.30",
+CONTROL-050,Establish human-centered AI design framework,"Identify human values requirements, establish transparency mechanisms, design inclusive and accessible AI systems, implement feedback mechanisms, define human oversight and control, and involve users in design process.",Over- or under-reliance and unsafe use,- Human-AI Interaction,- ATS.10,
+CONTROL-051,Implement AI harm analysis and mitigation,"Analyze and assess harms, mitigate through prevention, detection and intervention mechanisms, and design systems to allow calibration at deployment.",Lack of robustness,- Performance & Robustness,- ATS.11,
+CONTROL-052,Establish AI metrics and measurement framework,"Identify, assess and select appropriate metrics for AI systems, re-evaluate metrics as systems progress through lifecycle, and continuously verify correctness of metrics.",Oversight and evaluation challenges,- Performance & Robustness,- ATS.12,
+CONTROL-053,Implement AI data lifecycle management,"Create and collect data for AI systems with clear purpose, plan for data archival and destruction, analyze data for use through supply chain mapping and traceability, and implement data maintenance and reuse practices.",Lack of training data transparency,- Explainability & Transparency,"- ATS.13
+- ATS.14
+- ATS.15
+- ATS.16
+- ATS.17",
+CONTROL-054,Establish AI data integration and fusion framework,"Perform data validation to ensure fitness for purpose, analyze data fusion and integration requirements, establish data fusion approaches, and identify data sharing arrangements for consistency.",Lack of training data transparency,- Explainability & Transparency,- ATS.18,
+CONTROL-055,Implement AI model dataset management,"Measure dataset representativeness, separate training from validation and testing datasets, manage bias in data, and build reference or contextual datasets for generative AI quality improvement.",Lack of adequate capabilities,- Performance & Robustness,- ATS.19,
+CONTROL-056,Establish AI model development framework,"Define success criteria covering training and operational limitations, establish model architecture suitable for use case and data, select algorithms aligned with AI system purpose, set training boundaries for infrastructure and cost limitations.",Lack of adequate capabilities,- Performance & Robustness,"- ATS.20
+- ATS.21",
+CONTROL-057,Implement AI model assessment and selection,"Set assessment criteria for AI models against pre-defined metrics, identify situations when AI outputs should not be provided, apply considerations for reusing existing models, create optimized models for target domain, and use multiple architectures and learning strategies.",Lack of adequate capabilities,- Performance & Robustness,"- ATS.22
+- ATS.23
+- ATS.24",
+CONTROL-058,Establish AI model interface and version control,"Establish interface tools and feedback channels for machines and humans, and perform comprehensive model version control throughout development and deployment.",Inadequate observability,- Explainability & Transparency,- ATS.25,
+CONTROL-059,Implement comprehensive AI testing framework,"Mitigate bias in testing, define test criteria and coverage measurement approaches, define test adequacy strategy, and perform human verification of test design for correctness, consistency and completeness.",Lack of robustness,- Performance & Robustness,"- ATS.26
+- ATS.27",
+CONTROL-060,Establish AI performance and safety testing,"Conduct functional performance testing, controllability testing for human oversight, explainability and transparency testing, calibration testing, logging tests, computational performance testing, and safety testing through negative testing and fault injection.",Lack of robustness,- Performance & Robustness,"- ATS.27
+- ATS.28",
+CONTROL-061,Implement AI security and compliance testing,"Test reliability through stress testing and edge cases, undertake adversarial testing and red team exercises, verify compliance with policies and legislation, verify conformance with coding standards, and perform vulnerability testing.",Lack of robustness,- Performance & Robustness,"- ATS.28
+- ATS.29",
+CONTROL-062,Establish AI acceptance and regression testing,"Perform user acceptance testing with diverse end-users in real-world scenarios, and conduct robust regression testing to mitigate risks from system changes.",Lack of robustness,- Performance & Robustness,- ATS.30,
+CONTROL-063,Implement AI integration and deployment readiness,"Ensure AI system meets architecture and operational requirements including security authority to operate, identify suitable integration tests for operational environment, systems and data.",Lack of robustness,- Performance & Robustness,"- ATS.31
+- ATS.32",
+CONTROL-064,Establish AI deployment and rollout management,"Apply secure continuous integration practices, develop business continuity plans, ensure staging environment consistency, implement phased rollout strategies with readiness verification and change management.",Lack of robustness,- Performance & Robustness,"- ATS.33
+- ATS.34
+- ATS.35",
+CONTROL-065,Implement AI deployment monitoring and rollback,"Define comprehensive rollout and rollback strategy, implement load balancing and traffic shifting, conduct regular health checks and probes, and implement rollback mechanisms for failure scenarios.",Lack of robustness,- Performance & Robustness,- ATS.36,
+CONTROL-066,Establish AI operational monitoring framework,"Define reporting and alerting requirements, implement monitoring tools, establish feedback loops for continuous improvement, and monitor system health and infrastructure.",Inadequate observability,- Performance & Robustness,"- ATS.37
+- ATS.38",
+CONTROL-067,Implement comprehensive AI system monitoring,"Monitor performance and AI drift against pre-defined metrics, monitor safety, reliability, human-machine collaboration, unintended consequences, transparency, explainability, costs, security, and compliance.",Inadequate observability,- Performance & Robustness,- ATS.38,
+CONTROL-068,Establish AI incident management and response,"Define incident handling processes, implement corrective and preventive actions for incidents, and establish clear escalation and communication procedures.",Governance failures,- Societal Impact,- ATS.39,
+CONTROL-069,Implement AI system decommissioning planning,"Define scope of decommissioning activities, conduct impact analysis of system retirement, proactively communicate system retirement to stakeholders, and establish timeline and resource requirements.",Governance failures,- Societal Impact,- ATS.40,
+CONTROL-070,Execute AI system decommissioning,"Retain AI system compliance records, disable computing resources dedicated to AI system, securely decommission or repurpose computing resources including individual and shared components.",Governance failures,- Societal Impact,- ATS.41,
+CONTROL-071,Complete AI system decommissioning documentation,"Finalize decommissioning information and update organizational documentation, ensure all stakeholders are informed of completion, and archive necessary records for compliance and audit purposes.",Governance failures,- Societal Impact,- ATS.42,
