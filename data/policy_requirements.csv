@@ -1,214 +1,149 @@
-Regulation,Policy Req Key,Policy Requirement,Citation,Related Controls,Related Control IDs,Formula for how Controls meet requirement,
-AI Technical Standard,ATS.1,"Identify a suitable operational model to design, develop, and deliver the system securely and efficiently",Criterion 1,Establish operational model and delivery framework,- CONTROL-043,
-AI Technical Standard,ATS.1,Consider the technology impacts of the operating model,Criterion 2,Establish operational model and delivery framework,- CONTROL-043,
-AI Technical Standard,ATS.1,Consider technology hosting strategies,Criterion 3,Establish operational model and delivery framework,- CONTROL-043,
-AI Technical Standard,ATS.2,Evaluate existing reference architectures,Criterion 4,Establish operational model and delivery framework,- CONTROL-043,
-AI Technical Standard,ATS.2,Monitor emerging reference architectures to evaluate and update the AI system,Criterion 5,Establish operational model and delivery framework,- CONTROL-043,
-AI Technical Standard,ATS.3,Identify and assign AI roles to ensure a diverse team of business and technology professionals with specialised skills,Criterion 6,Establish AI roles and capability management,- CONTROL-044,
-AI Technical Standard,ATS.3,"Build and maintain AI capabilities by undertaking regular training and education of end users, staff, and stakeholders",Criterion 7,Establish AI roles and capability management,- CONTROL-044,
-AI Technical Standard,ATS.3,"Mitigate staff over-reliance, under-reliance, and aversion of AI",Criterion 8,Establish AI roles and capability management,- CONTROL-044,
-AI Technical Standard,ATS.4,Provide end-to-end auditability,Criterion 9,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.4,Perform ongoing data-specific checks across the AI lifecycle,Criterion 10,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.4,Perform ongoing model-specific checks across the AI lifecycle,Criterion 11,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.5,"Explain the AI system and technology used, including its limitations and capabilities",Criterion 12,Establish AI system explainability requirements,- CONTROL-046,
-AI Technical Standard,ATS.5,Explain outputs made by the AI system to end users,Criterion 13,Establish AI system explainability requirements,- CONTROL-046,
-AI Technical Standard,ATS.5,Explain how data is used and shared by the AI system,Criterion 14,Establish AI system explainability requirements,- CONTROL-046,
-AI Technical Standard,ATS.6,"Identify how bias could affect people, processes, data, and technologies involved in the AI system lifecycle",Criterion 15,Implement bias management across AI lifecycle,- CONTROL-047,
-AI Technical Standard,ATS.6,Assess the impact of bias on your use case,Criterion 16,Implement bias management across AI lifecycle,- CONTROL-047,
-AI Technical Standard,ATS.6,Manage identified bias across the AI system lifecycle,Criterion 17,Implement bias management across AI lifecycle,- CONTROL-047,
-AI Technical Standard,ATS.7,Apply version management practices to the end-to-end development lifecycle,Criterion 18,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.7,"Use metadata in version control to distinguish between production and non-production data, models, and code",Criterion 19,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.7,Use a version control toolset to improve useability for users,Criterion 20,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.7,Record version control information in audit logs,Criterion 21,Implement AI lifecycle audit and monitoring framework,- CONTROL-045,
-AI Technical Standard,ATS.8,"Apply visual watermarks and metadata to generated media content to provide transparency and provenance, including authorship",Criterion 22,Establish watermarking and AI disclosure framework,- CONTROL-048,
-AI Technical Standard,ATS.8,Apply watermarks that are WCAG compatible where relevant,Criterion 23,Establish watermarking and AI disclosure framework,- CONTROL-048,
-AI Technical Standard,ATS.8,Apply visual and accessible content to indicate when a user is interacting with an AI system,Criterion 24,Establish watermarking and AI disclosure framework,- CONTROL-048,
-AI Technical Standard,ATS.8,"For hidden watermarks, use watermarking tools based on the use case and content risk",Criterion 25,Establish watermarking and AI disclosure framework,- CONTROL-048,
-AI Technical Standard,ATS.8,Assess watermarking risks and limitations,Criterion 26,Establish watermarking and AI disclosure framework,- CONTROL-048,
-AI Technical Standard,ATS.9,"Define the problem to be solved, its context, intended use, and impacted stakeholders",Criterion 27,Implement AI system planning and assessment,- CONTROL-049,
-AI Technical Standard,ATS.9,Assess AI and non-AI alternatives,Criterion 28,Implement AI system planning and assessment,- CONTROL-049,
-AI Technical Standard,ATS.9,Assess environmental impact and sustainability,Criterion 29,Implement AI system planning and assessment,- CONTROL-049,
-AI Technical Standard,ATS.9,Perform cost analysis across all aspects of the AI system,Criterion 30,Implement AI system planning and assessment,- CONTROL-049,
-AI Technical Standard,ATS.9,Analyse how the use of AI will impact the solution and its delivery,Criterion 31,Implement AI system planning and assessment,- CONTROL-049,
-AI Technical Standard,ATS.10,Identify human values requirements,Criterion 32,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.10,"Establish a mechanism to inform users of AI interactions and output, as part of transparency",Criterion 33,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.10,"Design AI systems to be inclusive, ethical, and meet accessibility standards. using appropriate mechanisms",Criterion 34,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.10,Design feedback mechanisms,Criterion 35,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.10,Define human oversight and control mechanisms,Criterion 36,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.10,Involve users in the design process,Criterion 37,Establish human-centered AI design framework,- CONTROL-050,
-AI Technical Standard,ATS.11,Analyse and assess harms,Criterion 38,Implement AI harm analysis and mitigation,- CONTROL-051,
-AI Technical Standard,ATS.11,"Mitigate harms by embedding mechanisms for prevention, detection, and intervention",Criterion 39,Implement AI harm analysis and mitigation,- CONTROL-051,
-AI Technical Standard,ATS.11,Design the system to allow calibration at deployment,Criterion 40,Implement AI harm analysis and mitigation,- CONTROL-051,
-AI Technical Standard,ATS.12,"Identify, assess, and select metrics appropriate to the AI system",Criterion 41,Establish AI metrics and measurement framework,- CONTROL-052,
-AI Technical Standard,ATS.12,Re-evaluate the selection of appropriate success metrics as the AI system moves through the AI lifecycle,Criterion 42,Establish AI metrics and measurement framework,- CONTROL-052,
-AI Technical Standard,ATS.12,Continuously verify correctness of the metrics,Criterion 43,Establish AI metrics and measurement framework,- CONTROL-052,
-AI Technical Standard,ATS.13,Create and collect data for the AI system and identify the purpose for its use,Criterion 44,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.13,Plan for data archival and destruction,Criterion 45,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.13,Analyse data for use by mapping the data supply chain and ensuring traceability,Criterion 46,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.13,Implement practices to maintain and reuse data,Criterion 47,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,"Implement processes to enable data access and retrieval, encompassing the sharing, archiving, and deletion of data",Criterion 48,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,Establish standard operating procedures for data orchestration,Criterion 49,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,Configure integration processes to integrate data in increments,Criterion 50,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,Implement automation processes to orchestrate the reliable flow of data between systems and platforms,Criterion 51,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,Perform oversight and regular testing of task dependencies,Criterion 52,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.14,Establish and maintain data exchange processes,Criterion 53,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.15,Establish data cleaning procedures to manage any data issues,Criterion 54,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.15,Define data transformation processes to convert and optimise data for the AI system,Criterion 55,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.15,Map the points where transformation occurs between datasets and across the AI system,Criterion 56,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.15,Identify fit-for-purpose feature engineering techniques,Criterion 57,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.15,Apply consistent data transformation and feature engineering methods to support data reuse and extensibility,Criterion 58,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.16,Define quality assessment criteria for the data used in the AI system,Criterion 59,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.16,Implement data profiling activities and remediate any data quality issues,Criterion 60,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.16,Define processes for labelling data and managing the quality of data labels,Criterion 61,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.17,Perform data validation activities to ensure data meets the requirements for the system’s purpose,Criterion 62,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.17,Select data for use that is aligned with the purpose of the AI system,Criterion 63,Implement AI data lifecycle management,- CONTROL-053,
-AI Technical Standard,ATS.18,Analyse data fusion and integration requirements,Criterion 64,Establish AI data integration and fusion framework,- CONTROL-054,
-AI Technical Standard,ATS.18,Establish an approach to data fusion and integration,Criterion 65,Establish AI data integration and fusion framework,- CONTROL-054,
-AI Technical Standard,ATS.18,Identify data sharing arrangements and processes to maintain consistency,Criterion 66,Establish AI data integration and fusion framework,- CONTROL-054,
-AI Technical Standard,ATS.19,Measure how representative the model dataset is,Criterion 67,Implement AI model dataset management,- CONTROL-055,
-AI Technical Standard,ATS.19,Separate the model training dataset from the validation and testing datasets,Criterion 68,Implement AI model dataset management,- CONTROL-055,
-AI Technical Standard,ATS.19,Manage bias in the data,Criterion 69,Implement AI model dataset management,- CONTROL-055,
-AI Technical Standard,ATS.19,"For generative AI, build reference or contextual datasets to improve the quality of AI outputs",Criterion 70,Implement AI model dataset management,- CONTROL-055,
-AI Technical Standard,ATS.20,Establish success criteria that cover any AI training and operational limitations for infrastructure and costs,Criterion 71,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.20,Define a model architecture for the use case suitable to the data and AI system operation,Criterion 72,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.20,Select algorithms aligned with the purpose of the AI system and the available data,Criterion 73,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.20,"Set training boundaries in relation to any infrastructure, performance, and cost limitations",Criterion 74,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.20,"Start small, scale gradually",Criterion 75,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.21,Establish compute resources and infrastructure for the training environment,Criterion 76,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.21,Secure the infrastructure,Criterion 77,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.21,"Reuse available approved AI modelling frameworks, libraries, and tools",Criterion 78,Establish AI model development framework,- CONTROL-056,
-AI Technical Standard,ATS.22,"Set assessment criteria for the AI models, with respect to pre-defined metrics for the AI system",Criterion 79,Implement AI model assessment and selection,- CONTROL-057,
-AI Technical Standard,ATS.22,Identify and address situations when AI outputs should not be provided,Criterion 80,Implement AI model assessment and selection,- CONTROL-057,
-AI Technical Standard,ATS.22,"Apply considerations for reusing existing agency models, off-the-shelf, and pre-trained models",Criterion 81,Implement AI model assessment and selection,- CONTROL-057,
-AI Technical Standard,ATS.22,Create or fine-tune models optimised for target domain environment,Criterion 82,Implement AI model assessment and selection,- CONTROL-057,
-AI Technical Standard,ATS.22,Create and train using multiple model architectures and learning strategies,Criterion 83,Implement AI model assessment and selection,- CONTROL-057,
-AI Technical Standard,ATS.23,Set techniques to validate AI trained models,Criterion 84,Implement AI model assessment and selection,- CONTROL-057
-,
-AI Technical Standard,ATS.23,Evaluate the model against training boundaries,Criterion 85,Implement AI model assessment and selection,- CONTROL-057
-,
-AI Technical Standard,ATS.23,"Evaluate the model for bias, implement and test bias mitigations",Criterion 86,Implement AI model assessment and selection,- CONTROL-057
-,
-AI Technical Standard,ATS.23,Identify relevant model refinement methods,Criterion 87,Implement AI model assessment and selection,- CONTROL-057
-,
-AI Technical Standard,ATS.24,Assess a pool of trained models against acceptance metrics to select a model for the AI system,Criterion 88,Implement AI model assessment and selection,- CONTROL-057
-,
-AI Technical Standard,ATS.25,Establish interface tools and feedback channels for machines and humans,Criterion 89,Establish AI model interface and version control,- CONTROL-058
-,
-AI Technical Standard,ATS.25,Perform model version control,Criterion 90,Establish AI model interface and version control,- CONTROL-058
-,
-AI Technical Standard,ATS.26,Mitigate bias in the testing process,Criterion 91,Implement comprehensive AI testing framework,- CONTROL-059
-,
-AI Technical Standard,ATS.26,Define test criteria approaches,Criterion 92,Implement comprehensive AI testing framework,- CONTROL-059
-,
-AI Technical Standard,ATS.26,Define how test coverage will be measured,Criterion 93,Implement comprehensive AI testing framework,- CONTROL-059
-,
-AI Technical Standard,ATS.26,Define a strategy to ensure test adequacy,Criterion 94,Implement comprehensive AI testing framework,- CONTROL-059
-,
-AI Technical Standard,ATS.27,"Undertake human verification of test design and implementation for correctness, consistency, and completeness",Criterion 95,Implement comprehensive AI testing framework,- CONTROL-059
-,
-AI Technical Standard,ATS.27,Conduct functional performance testing to verify the correctness of the AI System Under Test (SUT) as per the pre-defined metrics,Criterion 96,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.27,"Perform controllability testing to verify human oversight and control, and system control requirements",Criterion 97,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.27,Perform explainability and transparency testing as per the requirements,Criterion 98,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.27,Perform calibration testing as per the requirements,Criterion 99,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.27,Perform logging tests as per the requirements,Criterion 100,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.28,Test the computational performance of the system,Criterion 101,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.28,"Test safety measures through negative testing methods, failure testing, and fault injection",Criterion 102,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.28,"Test reliability of the AI output, through stress testing over an extended period, simulating edge cases, and operating under extreme conditions",Criterion 103,Establish AI performance and safety testing,- CONTROL-060
-,
-AI Technical Standard,ATS.28,"Undertake adversarial testing (red team testing), attempting to break security and privacy measures to identify weaknesses",Criterion 104,Implement AI security and compliance testing,- CONTROL-061
-,
-AI Technical Standard,ATS.29,"Verify compliance with relevant policies, frameworks, and legislation",Criterion 105,Implement AI security and compliance testing,- CONTROL-061
-,
-AI Technical Standard,ATS.29,Verify conformance against organisation and industry-specific coding standards,Criterion 106,Implement AI security and compliance testing,- CONTROL-061
-,
-AI Technical Standard,ATS.29,Perform vulnerability testing to identify any well-known vulnerabilities,Criterion 107,Implement AI security and compliance testing,- CONTROL-061
-,
-AI Technical Standard,ATS.30,"Perform user acceptance testing (UAT) and scenario testing, validating the system with a diversity of end-users in their operating contexts and real-world scenarios",Criterion 108,Establish AI acceptance and regression testing,- CONTROL-062
-,
-AI Technical Standard,ATS.30,"Perform robust regression testing to mitigate the heightened risk of escaped defects resulting from changes, such as a step change in parameters",Criterion 109,Establish AI acceptance and regression testing,- CONTROL-062
-,
-AI Technical Standard,ATS.31,Ensure the AI system meets architecture and operational requirements with the Australian Government Security Authority to Operate (SATO),Criterion 110,Implement AI integration and deployment readiness,- CONTROL-063
-,
-AI Technical Standard,ATS.31,"Identify suitable tests for integration with the operational environment, systems, and data",Criterion 111,Implement AI integration and deployment readiness,- CONTROL-063
-,
-AI Technical Standard,ATS.32,Apply secure and auditable continuous integration practices for AI systems,Criterion 112,Implement AI integration and deployment readiness,- CONTROL-063
-,
-AI Technical Standard,ATS.33,Develop plans to ensure critical systems remain operational during disruptions,Criterion 113,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.34,"Ensure the staging environment mirrors the production environment in configurations, libraries, and dependencies for consistency and predictability",Criterion 114,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.34,Measure the performance of the AI system in the staging environment against predefined metrics,Criterion 115,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.34,"Ensure deployment strategies include monitoring for AI specific metrics, such as inference latency and AI output accuracy",Criterion 116,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.35,Apply strategies for phased roll-out,Criterion 117,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.35,"Apply readiness verification, assurance checks and change management practices for the AI system",Criterion 118,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.35,Apply strategies for limiting service interruptions,Criterion 119,Establish AI deployment and rollout management,- CONTROL-064
-,
-AI Technical Standard,ATS.36,Define a comprehensive rollout and rollback strategy,Criterion 120,Implement AI deployment monitoring and rollback,- CONTROL-065
-,
-AI Technical Standard,ATS.36,Implement load balancing and traffic shifting methods for system rollout,Criterion 121,Implement AI deployment monitoring and rollback,- CONTROL-065
-,
-AI Technical Standard,ATS.36,"Conduct regular health checks, readiness, and startup probes to verify stability and performance on the deployment environment",Criterion 122,Implement AI deployment monitoring and rollback,- CONTROL-065
-,
-AI Technical Standard,ATS.36,Implement rollback mechanisms to revert to the last stable version in case of failure,Criterion 123,Implement AI deployment monitoring and rollback,- CONTROL-065
-,
-AI Technical Standard,ATS.37,Define reporting requirements,Criterion 124,Establish AI operational monitoring framework,- CONTROL-066
-,
-AI Technical Standard,ATS.37,Define alerting requirements,Criterion 125,Establish AI operational monitoring framework,- CONTROL-066
-,
-AI Technical Standard,ATS.37,Implement monitoring tools,Criterion 126,Establish AI operational monitoring framework,- CONTROL-066
-,
-AI Technical Standard,ATS.37,Implement feedback loop to ensure that insights from monitoring are fed back into the development and improvement of the AI system,Criterion 127,Establish AI operational monitoring framework,- CONTROL-066
-,
-AI Technical Standard,ATS.38,Test periodically after deployment and have a clear framework to manage any issues,Criterion 128,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor the system as agreed and specified in its operating procedures,Criterion 129,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor performance and AI drift as per pre-defined metrics,Criterion 130,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor health of the system and infrastructure,Criterion 131,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor safety,Criterion 132,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor reliability metrics and mechanisms,Criterion 133,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor human-machine collaboration,Criterion 134,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor for unintended consequences,Criterion 135,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor transparency and explainability,Criterion 136,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor costs,Criterion 137,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor security,Criterion 138,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.38,Monitor compliance of the AI system,Criterion 139,Implement comprehensive AI system monitoring,- CONTROL-067
-,
-AI Technical Standard,ATS.39,Define incident handling processes,Criterion 140,Establish AI incident management and response,- CONTROL-068
-,
-AI Technical Standard,ATS.39,Implement corrective and preventive actions for incidents,Criterion 141,Establish AI incident management and response,- CONTROL-068
-,
-AI Technical Standard,ATS.40,Define the scope of decommissioning activities,Criterion 142,Implement AI system decommissioning planning,- CONTROL-069
-,
-AI Technical Standard,ATS.40,Conduct an impact analysis of decommissioning the target AI system,Criterion 143,Implement AI system decommissioning planning,- CONTROL-069
-,
-AI Technical Standard,ATS.40,Proactively communicate system retirement,Criterion 144,Implement AI system decommissioning planning,- CONTROL-069
-,
-AI Technical Standard,ATS.41,Retain AI system compliance records,Criterion 145,Execute AI system decommissioning,- CONTROL-070
-,
-AI Technical Standard,ATS.41,Disable computing resources or components specifically dedicated to the AI system,Criterion 146,Execute AI system decommissioning,- CONTROL-070
-,
-AI Technical Standard,ATS.41,"Securely decommission or repurpose all computing resources specifically dedicated to the AI system, including individual and shared components",Criterion 147,Execute AI system decommissioning,- CONTROL-070
-,
-AI Technical Standard,ATS.42,Finalise decommissioning information and update organisational documentation,Criterion 148,Complete AI system decommissioning documentation,- CONTROL-071
-,
+Regulation,Policy Req Key,Policy Requirement,Citation,Related Controls,Related Control IDs,Formula for how Controls meet requirement,Unnamed: 7,Tags
+AI Technical Standard,ATS.1,"Identify a suitable operational model to design, develop, and deliver the system securely and efficiently",Criterion 1,"CONTROL-036: Establish responsible development and deployment policy, CONTROL-038: Establish AI risk management system, CONTROL-040: Establish documentation sharing mechanism, CONTROL-041: Implement a risk reporting mechanism, CONTROL-042: Establish a general purpose incident response mechanism","CONTROL-036, CONTROL-038, CONTROL-040, CONTROL-041, CONTROL-042",,,Operations/Delivery
+AI Technical Standard,ATS.1,Consider the technology impacts of the operating model,Criterion 2,,,,,
+AI Technical Standard,ATS.1,Consider technology hosting strategies,Criterion 3,,,,,
+AI Technical Standard,ATS.2,Evaluate existing reference architectures,Criterion 4,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.2,Monitor emerging reference architectures to evaluate and update the AI system,Criterion 5,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-006, CONTROL-007, CONTROL-010, CONTROL-012, CONTROL-013, CONTROL-041",,,Operations/Delivery
+AI Technical Standard,ATS.3,Identify and assign AI roles to ensure a diverse team of business and technology professionals with specialised skills,Criterion 6,"CONTROL-034: Establish AI legal compliance process, CONTROL-036: Establish responsible development and deployment policy","CONTROL-034, CONTROL-036",,,
+AI Technical Standard,ATS.3,"Build and maintain AI capabilities by undertaking regular training and education of end users, staff, and stakeholders",Criterion 7,,,,,
+AI Technical Standard,ATS.3,"Mitigate staff over-reliance, under-reliance, and aversion of AI",Criterion 8,,,,,
+AI Technical Standard,ATS.4,Provide end-to-end auditability,Criterion 9,,,,,Records/Accountability
+AI Technical Standard,ATS.4,Perform ongoing data-specific checks across the AI lifecycle,Criterion 10,,,,,
+AI Technical Standard,ATS.4,Perform ongoing model-specific checks across the AI lifecycle,Criterion 11,,,,,
+AI Technical Standard,ATS.5,"Explain the AI system and technology used, including its limitations and capabilities",Criterion 12,,,,,
+AI Technical Standard,ATS.5,Explain outputs made by the AI system to end users,Criterion 13,,,,,
+AI Technical Standard,ATS.5,Explain how data is used and shared by the AI system,Criterion 14,,,,,
+AI Technical Standard,ATS.6,"Identify how bias could affect people, processes, data, and technologies involved in the AI system lifecycle",Criterion 15,"CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-028: Establish user rights and recourse framework","CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-028",,,Administrative Law/Fairness
+AI Technical Standard,ATS.6,Assess the impact of bias on your use case,Criterion 16,"CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-028: Establish user rights and recourse framework","CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-028",,,Administrative Law/Fairness
+AI Technical Standard,ATS.6,Manage identified bias across the AI system lifecycle,Criterion 17,"CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-028: Establish user rights and recourse framework","CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-028",,,Administrative Law/Fairness
+AI Technical Standard,ATS.7,Apply version management practices to the end-to-end development lifecycle,Criterion 18,,,,,
+AI Technical Standard,ATS.7,"Use metadata in version control to distinguish between production and non-production data, models, and code",Criterion 19,,,,,
+AI Technical Standard,ATS.7,Use a version control toolset to improve useability for users,Criterion 20,,,,,
+AI Technical Standard,ATS.7,Record version control information in audit logs,Criterion 21,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,Records/Accountability
+AI Technical Standard,ATS.8,"Apply visual watermarks and metadata to generated media content to provide transparency and provenance, including authorship",Criterion 22,"CONTROL-009: Establish AI system documentation framework, CONTROL-011: Establish AI decision explanation framework, CONTROL-020: Establish information quality assurance framework, CONTROL-025: Implement AI system disclosure requirements, CONTROL-039: Establish data governance and management practices, CONTROL-040: Establish documentation sharing mechanism","CONTROL-009, CONTROL-011, CONTROL-020, CONTROL-025, CONTROL-039, CONTROL-040",,,Transparency/Explainability
+AI Technical Standard,ATS.8,Apply watermarks that are WCAG compatible where relevant,Criterion 23,,,,,
+AI Technical Standard,ATS.8,Apply visual and accessible content to indicate when a user is interacting with an AI system,Criterion 24,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-022, CONTROL-023",,,
+AI Technical Standard,ATS.8,"For hidden watermarks, use watermarking tools based on the use case and content risk",Criterion 25,,,,,
+AI Technical Standard,ATS.8,Assess watermarking risks and limitations,Criterion 26,,,,,
+AI Technical Standard,ATS.9,"Define the problem to be solved, its context, intended use, and impacted stakeholders",Criterion 27,,,,,
+AI Technical Standard,ATS.9,Assess AI and non-AI alternatives,Criterion 28,,,,,
+AI Technical Standard,ATS.9,Assess environmental impact and sustainability,Criterion 29,,,,,
+AI Technical Standard,ATS.9,Perform cost analysis across all aspects of the AI system,Criterion 30,,,,,
+AI Technical Standard,ATS.9,Analyse how the use of AI will impact the solution and its delivery,Criterion 31,,,,,Operations/Delivery
+AI Technical Standard,ATS.10,Identify human values requirements,Criterion 32,,,,,
+AI Technical Standard,ATS.10,"Establish a mechanism to inform users of AI interactions and output, as part of transparency",Criterion 33,"CONTROL-011: Establish AI decision explanation framework, CONTROL-025: Implement AI system disclosure requirements, CONTROL-040: Establish documentation sharing mechanism","CONTROL-011, CONTROL-025, CONTROL-040",,,Transparency/Explainability
+AI Technical Standard,ATS.10,"Design AI systems to be inclusive, ethical, and meet accessibility standards. using appropriate mechanisms",Criterion 34,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention, CONTROL-034: Establish AI legal compliance process, CONTROL-036: Establish responsible development and deployment policy","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-022, CONTROL-023, CONTROL-034, CONTROL-036",,,
+AI Technical Standard,ATS.10,Design feedback mechanisms,Criterion 35,,,,,
+AI Technical Standard,ATS.10,Define human oversight and control mechanisms,Criterion 36,"CONTROL-011: Establish AI decision explanation framework, CONTROL-028: Establish user rights and recourse framework, CONTROL-030: Establish human‑AI interaction safety framework","CONTROL-011, CONTROL-028, CONTROL-030",,,Human Oversight/Contestability
+AI Technical Standard,ATS.10,Involve users in the design process,Criterion 37,,,,,
+AI Technical Standard,ATS.11,Analyse and assess harms,Criterion 38,,,,,
+AI Technical Standard,ATS.11,"Mitigate harms by embedding mechanisms for prevention, detection, and intervention",Criterion 39,,,,,
+AI Technical Standard,ATS.11,Design the system to allow calibration at deployment,Criterion 40,,,,,
+AI Technical Standard,ATS.12,"Identify, assess, and select metrics appropriate to the AI system",Criterion 41,,,,,
+AI Technical Standard,ATS.12,Re-evaluate the selection of appropriate success metrics as the AI system moves through the AI lifecycle,Criterion 42,,,,,
+AI Technical Standard,ATS.12,Continuously verify correctness of the metrics,Criterion 43,,,,,
+AI Technical Standard,ATS.13,Create and collect data for the AI system and identify the purpose for its use,Criterion 44,,,,,
+AI Technical Standard,ATS.13,Plan for data archival and destruction,Criterion 45,,,,,
+AI Technical Standard,ATS.13,Analyse data for use by mapping the data supply chain and ensuring traceability,Criterion 46,,,,,
+AI Technical Standard,ATS.13,Implement practices to maintain and reuse data,Criterion 47,,,,,
+AI Technical Standard,ATS.14,"Implement processes to enable data access and retrieval, encompassing the sharing, archiving, and deletion of data",Criterion 48,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-022, CONTROL-023",,,Security
+AI Technical Standard,ATS.14,Establish standard operating procedures for data orchestration,Criterion 49,,,,,
+AI Technical Standard,ATS.14,Configure integration processes to integrate data in increments,Criterion 50,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.14,Implement automation processes to orchestrate the reliable flow of data between systems and platforms,Criterion 51,,,,,
+AI Technical Standard,ATS.14,Perform oversight and regular testing of task dependencies,Criterion 52,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.14,Establish and maintain data exchange processes,Criterion 53,,,,,
+AI Technical Standard,ATS.15,Establish data cleaning procedures to manage any data issues,Criterion 54,,,,,
+AI Technical Standard,ATS.15,Define data transformation processes to convert and optimise data for the AI system,Criterion 55,,,,,
+AI Technical Standard,ATS.15,Map the points where transformation occurs between datasets and across the AI system,Criterion 56,,,,,
+AI Technical Standard,ATS.15,Identify fit-for-purpose feature engineering techniques,Criterion 57,,,,,
+AI Technical Standard,ATS.15,Apply consistent data transformation and feature engineering methods to support data reuse and extensibility,Criterion 58,,,,,
+AI Technical Standard,ATS.16,Define quality assessment criteria for the data used in the AI system,Criterion 59,,,,,
+AI Technical Standard,ATS.16,Implement data profiling activities and remediate any data quality issues,Criterion 60,,,,,
+AI Technical Standard,ATS.16,Define processes for labelling data and managing the quality of data labels,Criterion 61,,,,,
+AI Technical Standard,ATS.17,Perform data validation activities to ensure data meets the requirements for the system’s purpose,Criterion 62,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.17,Select data for use that is aligned with the purpose of the AI system,Criterion 63,,,,,
+AI Technical Standard,ATS.18,Analyse data fusion and integration requirements,Criterion 64,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.18,Establish an approach to data fusion and integration,Criterion 65,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.18,Identify data sharing arrangements and processes to maintain consistency,Criterion 66,,,,,
+AI Technical Standard,ATS.19,Measure how representative the model dataset is,Criterion 67,,,,,
+AI Technical Standard,ATS.19,Separate the model training dataset from the validation and testing datasets,Criterion 68,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-009: Establish AI system documentation framework, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-020: Establish information quality assurance framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-039: Establish data governance and management practices","CONTROL-003, CONTROL-004, CONTROL-009, CONTROL-012, CONTROL-020, CONTROL-022, CONTROL-039",,,Robustness
+AI Technical Standard,ATS.19,Manage bias in the data,Criterion 69,"CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-028: Establish user rights and recourse framework","CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-028",,,Administrative Law/Fairness
+AI Technical Standard,ATS.19,"For generative AI, build reference or contextual datasets to improve the quality of AI outputs",Criterion 70,,,,,
+AI Technical Standard,ATS.20,Establish success criteria that cover any AI training and operational limitations for infrastructure and costs,Criterion 71,,,,,
+AI Technical Standard,ATS.20,Define a model architecture for the use case suitable to the data and AI system operation,Criterion 72,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.20,Select algorithms aligned with the purpose of the AI system and the available data,Criterion 73,,,,,
+AI Technical Standard,ATS.20,"Set training boundaries in relation to any infrastructure, performance, and cost limitations",Criterion 74,,,,,
+AI Technical Standard,ATS.20,"Start small, scale gradually",Criterion 75,,,,,
+AI Technical Standard,ATS.21,Establish compute resources and infrastructure for the training environment,Criterion 76,,,,,
+AI Technical Standard,ATS.21,Secure the infrastructure,Criterion 77,,,,,
+AI Technical Standard,ATS.21,"Reuse available approved AI modelling frameworks, libraries, and tools",Criterion 78,,,,,
+AI Technical Standard,ATS.22,"Set assessment criteria for the AI models, with respect to pre-defined metrics for the AI system",Criterion 79,,,,,
+AI Technical Standard,ATS.22,Identify and address situations when AI outputs should not be provided,Criterion 80,,,,,
+AI Technical Standard,ATS.22,"Apply considerations for reusing existing agency models, off-the-shelf, and pre-trained models",Criterion 81,,,,,
+AI Technical Standard,ATS.22,Create or fine-tune models optimised for target domain environment,Criterion 82,,,,,
+AI Technical Standard,ATS.22,Create and train using multiple model architectures and learning strategies,Criterion 83,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,Operations/Delivery
+AI Technical Standard,ATS.23,Set techniques to validate AI trained models,Criterion 84,,,,,
+AI Technical Standard,ATS.23,Evaluate the model against training boundaries,Criterion 85,,,,,
+AI Technical Standard,ATS.23,"Evaluate the model for bias, implement and test bias mitigations",Criterion 86,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-028: Establish user rights and recourse framework","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-022, CONTROL-028",,,"Administrative Law/Fairness, Robustness"
+AI Technical Standard,ATS.23,Identify relevant model refinement methods,Criterion 87,,,,,
+AI Technical Standard,ATS.24,Assess a pool of trained models against acceptance metrics to select a model for the AI system,Criterion 88,,,,,
+AI Technical Standard,ATS.25,Establish interface tools and feedback channels for machines and humans,Criterion 89,,,,,
+AI Technical Standard,ATS.25,Perform model version control,Criterion 90,,,,,
+AI Technical Standard,ATS.26,Mitigate bias in the testing process,Criterion 91,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-014: Establish and apply fairness testing and validation framework, CONTROL-015: Implement fairness monitoring and remediation system, CONTROL-016: Establish universal access and performance design framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-028: Establish user rights and recourse framework","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-014, CONTROL-015, CONTROL-016, CONTROL-022, CONTROL-028",,,"Administrative Law/Fairness, Robustness"
+AI Technical Standard,ATS.26,Define test criteria approaches,Criterion 92,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.26,Define how test coverage will be measured,Criterion 93,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.26,Define a strategy to ensure test adequacy,Criterion 94,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.27,"Undertake human verification of test design and implementation for correctness, consistency, and completeness",Criterion 95,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.27,Conduct functional performance testing to verify the correctness of the AI System Under Test (SUT) as per the pre-defined metrics,Criterion 96,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.27,"Perform controllability testing to verify human oversight and control, and system control requirements",Criterion 97,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-011: Establish AI decision explanation framework, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-028: Establish user rights and recourse framework, CONTROL-030: Establish human‑AI interaction safety framework","CONTROL-003, CONTROL-004, CONTROL-011, CONTROL-012, CONTROL-022, CONTROL-028, CONTROL-030",,,"Human Oversight/Contestability, Robustness"
+AI Technical Standard,ATS.27,Perform explainability and transparency testing as per the requirements,Criterion 98,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-011: Establish AI decision explanation framework, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-025: Implement AI system disclosure requirements, CONTROL-040: Establish documentation sharing mechanism","CONTROL-003, CONTROL-004, CONTROL-011, CONTROL-012, CONTROL-022, CONTROL-025, CONTROL-040",,,"Robustness, Transparency/Explainability"
+AI Technical Standard,ATS.27,Perform calibration testing as per the requirements,Criterion 99,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.27,Perform logging tests as per the requirements,Criterion 100,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-022: Implement adversarial testing and red team program, CONTROL-041: Implement a risk reporting mechanism","CONTROL-003, CONTROL-004, CONTROL-010, CONTROL-012, CONTROL-013, CONTROL-022, CONTROL-041",,,Robustness
+AI Technical Standard,ATS.28,Test the computational performance of the system,Criterion 101,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.28,"Test safety measures through negative testing methods, failure testing, and fault injection",Criterion 102,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.28,"Test reliability of the AI output, through stress testing over an extended period, simulating edge cases, and operating under extreme conditions",Criterion 103,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.28,"Undertake adversarial testing (red team testing), attempting to break security and privacy measures to identify weaknesses",Criterion 104,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention, CONTROL-026: Implement a privacy protection framework, CONTROL-027: Implement a privacy incident detection and response, CONTROL-039: Establish data governance and management practices","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-012, CONTROL-022, CONTROL-023, CONTROL-026, CONTROL-027, CONTROL-039",,,"Privacy/APP, Robustness, Security"
+AI Technical Standard,ATS.29,"Verify compliance with relevant policies, frameworks, and legislation",Criterion 105,,,,,
+AI Technical Standard,ATS.29,Verify conformance against organisation and industry-specific coding standards,Criterion 106,,,,,
+AI Technical Standard,ATS.29,Perform vulnerability testing to identify any well-known vulnerabilities,Criterion 107,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.30,"Perform user acceptance testing (UAT) and scenario testing, validating the system with a diversity of end-users in their operating contexts and real-world scenarios",Criterion 108,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.30,"Perform robust regression testing to mitigate the heightened risk of escaped defects resulting from changes, such as a step change in parameters",Criterion 109,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.31,Ensure the AI system meets architecture and operational requirements with the Australian Government Security Authority to Operate (SATO),Criterion 110,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-006, CONTROL-007, CONTROL-012, CONTROL-022, CONTROL-023",,,"Operations/Delivery, Security"
+AI Technical Standard,ATS.31,"Identify suitable tests for integration with the operational environment, systems, and data",Criterion 111,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-006, CONTROL-007, CONTROL-012, CONTROL-022",,,"Operations/Delivery, Robustness"
+AI Technical Standard,ATS.32,Apply secure and auditable continuous integration practices for AI systems,Criterion 112,"CONTROL-006: Establish AI system integration framework, CONTROL-007: Implement AI system lifecycle management, CONTROL-012: Establish and apply performance testing and validation framework","CONTROL-006, CONTROL-007, CONTROL-012",,,"Operations/Delivery, Records/Accountability"
+AI Technical Standard,ATS.33,Develop plans to ensure critical systems remain operational during disruptions,Criterion 113,,,,,
+AI Technical Standard,ATS.34,"Ensure the staging environment mirrors the production environment in configurations, libraries, and dependencies for consistency and predictability",Criterion 114,,,,,
+AI Technical Standard,ATS.34,Measure the performance of the AI system in the staging environment against predefined metrics,Criterion 115,,,,,
+AI Technical Standard,ATS.34,"Ensure deployment strategies include monitoring for AI specific metrics, such as inference latency and AI output accuracy",Criterion 116,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.35,Apply strategies for phased roll-out,Criterion 117,,,,,
+AI Technical Standard,ATS.35,"Apply readiness verification, assurance checks and change management practices for the AI system",Criterion 118,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.35,Apply strategies for limiting service interruptions,Criterion 119,,,,,
+AI Technical Standard,ATS.36,Define a comprehensive rollout and rollback strategy,Criterion 120,,,,,
+AI Technical Standard,ATS.36,Implement load balancing and traffic shifting methods for system rollout,Criterion 121,,,,,
+AI Technical Standard,ATS.36,"Conduct regular health checks, readiness, and startup probes to verify stability and performance on the deployment environment",Criterion 122,,,,,
+AI Technical Standard,ATS.36,Implement rollback mechanisms to revert to the last stable version in case of failure,Criterion 123,,,,,
+AI Technical Standard,ATS.37,Define reporting requirements,Criterion 124,,,,,
+AI Technical Standard,ATS.37,Define alerting requirements,Criterion 125,,,,,
+AI Technical Standard,ATS.37,Implement monitoring tools,Criterion 126,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.37,Implement feedback loop to ensure that insights from monitoring are fed back into the development and improvement of the AI system,Criterion 127,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Test periodically after deployment and have a clear framework to manage any issues,Criterion 128,"CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-012: Establish and apply performance testing and validation framework, CONTROL-022: Implement adversarial testing and red team program","CONTROL-003, CONTROL-004, CONTROL-012, CONTROL-022",,,Robustness
+AI Technical Standard,ATS.38,Monitor the system as agreed and specified in its operating procedures,Criterion 129,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor performance and AI drift as per pre-defined metrics,Criterion 130,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor health of the system and infrastructure,Criterion 131,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor safety,Criterion 132,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor reliability metrics and mechanisms,Criterion 133,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor human-machine collaboration,Criterion 134,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor for unintended consequences,Criterion 135,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor transparency and explainability,Criterion 136,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-011: Establish AI decision explanation framework, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-025: Implement AI system disclosure requirements, CONTROL-040: Establish documentation sharing mechanism, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-011, CONTROL-013, CONTROL-025, CONTROL-040, CONTROL-041",,,Transparency/Explainability
+AI Technical Standard,ATS.38,Monitor costs,Criterion 137,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.38,Monitor security,Criterion 138,"CONTROL-001: Establish AI system access controls, CONTROL-002: Implement AI asset protection framework, CONTROL-003: Establish security validation framework, CONTROL-004: Implement continuous security testing system, CONTROL-005: Implement AI security defense system, CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-022: Implement adversarial testing and red team program, CONTROL-023: Implement system usage monitoring and prevention, CONTROL-041: Implement a risk reporting mechanism","CONTROL-001, CONTROL-002, CONTROL-003, CONTROL-004, CONTROL-005, CONTROL-010, CONTROL-013, CONTROL-022, CONTROL-023, CONTROL-041",,,Security
+AI Technical Standard,ATS.38,Monitor compliance of the AI system,Criterion 139,"CONTROL-010: Implement AI system monitoring and logging infrastructure, CONTROL-013: Implement performance monitoring and robustness system, CONTROL-041: Implement a risk reporting mechanism","CONTROL-010, CONTROL-013, CONTROL-041",,,
+AI Technical Standard,ATS.39,Define incident handling processes,Criterion 140,"CONTROL-019: Implement content safety incident response, CONTROL-027: Implement a privacy incident detection and response, CONTROL-041: Implement a risk reporting mechanism, CONTROL-042: Establish a general purpose incident response mechanism","CONTROL-019, CONTROL-027, CONTROL-041, CONTROL-042",,,
+AI Technical Standard,ATS.39,Implement corrective and preventive actions for incidents,Criterion 141,"CONTROL-019: Implement content safety incident response, CONTROL-027: Implement a privacy incident detection and response, CONTROL-041: Implement a risk reporting mechanism, CONTROL-042: Establish a general purpose incident response mechanism","CONTROL-019, CONTROL-027, CONTROL-041, CONTROL-042",,,
+AI Technical Standard,ATS.40,Define the scope of decommissioning activities,Criterion 142,,,,,
+AI Technical Standard,ATS.40,Conduct an impact analysis of decommissioning the target AI system,Criterion 143,,,,,
+AI Technical Standard,ATS.40,Proactively communicate system retirement,Criterion 144,,,,,
+AI Technical Standard,ATS.41,Retain AI system compliance records,Criterion 145,,,,,Records/Accountability
+AI Technical Standard,ATS.41,Disable computing resources or components specifically dedicated to the AI system,Criterion 146,,,,,
+AI Technical Standard,ATS.41,"Securely decommission or repurpose all computing resources specifically dedicated to the AI system, including individual and shared components",Criterion 147,,,,,
+AI Technical Standard,ATS.42,Finalise decommissioning information and update organisational documentation,Criterion 148,"CONTROL-009: Establish AI system documentation framework, CONTROL-040: Establish documentation sharing mechanism","CONTROL-009, CONTROL-040",,,

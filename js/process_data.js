@@ -58,13 +58,22 @@ function parseCSV(content) {
 function parseRelatedControls(controlsStr) {
     if (!controlsStr) return [];
 
-    // First split by newlines to handle multiple controls
-    return controlsStr
-        .split('\n')
-        .map(line => line.trim())
-        // Remove the leading hyphen if present
-        .map(line => line.replace(/^-\s*/, ''))
-        .filter(c => c && c.startsWith('CONTROL-'));
+    // Handle both comma-separated and newline-separated formats
+    let controls = [];
+    
+    // Try comma-separated first (new UCF format)
+    if (controlsStr.includes(',')) {
+        controls = controlsStr.split(',').map(c => c.trim());
+    } else {
+        // Fall back to newline-separated format
+        controls = controlsStr
+            .split('\n')
+            .map(line => line.trim())
+            // Remove the leading hyphen if present
+            .map(line => line.replace(/^-\s*/, ''));
+    }
+    
+    return controls.filter(c => c && c.startsWith('CONTROL-'));
 }
 
 // Process risk library
@@ -77,7 +86,9 @@ function processRiskLibrary(content) {
             return isValid;
         })
         .map(risk => {
-            const relatedControls = parseRelatedControls(risk['Related Controls']);
+            // Use 'Related Control IDs' column for the new UCF format
+            const controlsColumn = risk['Related Control IDs'] || risk['Related Controls'] || '';
+            const relatedControls = parseRelatedControls(controlsColumn);
 
             return {
                 id: risk['Risk Scenario'],
@@ -102,7 +113,7 @@ function processControlLibrary(content) {
         })
         .map(control => ({
             id: control['Control ID'],
-            label: control['Control Label'],
+            label: control['Control Label'] || control['Label'], // Handle both formats
             description: control['Description']
         }));
 
